@@ -16,6 +16,10 @@ node src/cli.mjs verify original-copy.mcd converted-eu.mcd
 
 Only raw 128 KiB PS1 memory card images are supported. Use the standard European language selection on the target game. Test the output in a separate game environment before trusting it. No ROMs or real saves are included.
 
+## Windows PAL lab
+
+The [PAL quality-of-life branch of Recomp](https://github.com/andreltcarvalho/DigimonWorld3-Recomp/tree/codex/pal-qol) can import a USA card into an isolated Windows profile. Its [lab guide](https://github.com/andreltcarvalho/DigimonWorld3-Recomp/blob/codex/pal-qol/docs/PAL_QOL_LAB.md#run-the-windows-lab) covers building, importing a private copy and running the European game. The converter's standalone commands above also work without Recomp.
+
 ## Specification-driven development
 
 - [Specification](docs/SPEC.md) — requirements and release gates.

@@ -55,3 +55,9 @@ No private memory cards, personal information or hashes are included in this rep
 
 - Converted a newer USA snapshot to a new EUR file and independently verified all structural and preservation checks. The live USA card and previous EUR laboratory card retained their original SHA-256 hashes. A separate disposable copy is available for the next runtime test; no previous save was overwritten.
 - The lab launcher accepts `-CardName` to select an existing `.mcd` file by safe basename within its isolated profile. Default behavior remains unchanged. Absolute paths and path traversal are rejected by parameter validation; all existing isolation checks still apply.
+
+## PAL quality-of-life lab integration (2026-11-30)
+
+- The isolated PAL lab previously prepared and booted a newer verified USA-to-EUR conversion. Private boot audits left both the original USA card and the persistent PAL lab card byte-identical. The timed boot checks did not consistently demonstrate that an occupied slot loaded.
+- The [PAL lab guide](https://github.com/andreltcarvalho/DigimonWorld3-Recomp/blob/codex/pal-qol/docs/PAL_QOL_LAB.md) records runtime and renderer checks. Those checks apply to the Recomp branch. The converter's matched-state, resave and progression release gates still apply.
+- All six automated converter tests passed with Node.js 24 on Windows for this documentation update. No additional private card or runtime run was performed for this update.
